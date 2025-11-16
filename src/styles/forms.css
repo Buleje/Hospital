@@ -1,0 +1,16 @@
+﻿textarea.af-input {
+  min-height: 70px;
+  padding-top: 0.4rem;
+  padding-bottom: 0.4rem;
+  border-radius: 12px;
+}
+
+.af-form-row {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.af-form-row .af-field {
+  flex: 1 1 0;
+}

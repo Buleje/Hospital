@@ -1,0 +1,220 @@
+﻿/* Botones */
+
+.af-btn {
+  border-radius: 999px;
+  border: 1px solid transparent;
+  padding: 0.4rem 0.95rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  background: #eef1ff;
+  color: var(--af-text-main);
+}
+
+.af-btn--primary {
+  background: var(--af-primary);
+  color: #ffffff;
+}
+
+.af-btn--ghost {
+  background: transparent;
+  border-color: var(--af-border-soft);
+}
+
+.af-btn--danger {
+  background: var(--af-danger);
+  color: #ffffff;
+}
+
+.af-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* Inputs / selects */
+
+.af-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+  font-size: 0.75rem;
+}
+
+.af-field label {
+  color: var(--af-text-soft);
+}
+
+.af-input,
+.af-select {
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid var(--af-border-soft);
+  padding: 0 0.75rem;
+  font-size: 0.85rem;
+  outline: none;
+  background: #ffffff;
+}
+
+.af-input:focus,
+.af-select:focus,
+textarea.af-input:focus {
+  border-color: var(--af-primary);
+}
+
+/* toolbars */
+
+.af-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.af-toolbar__group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* Tablas */
+
+table.af-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.af-table thead {
+  background: #f4f5fb;
+}
+
+.af-table th,
+.af-table td {
+  padding: 0.4rem 0.5rem;
+  border-bottom: 1px solid #edf0f7;
+  text-align: left;
+}
+
+.af-table th {
+  font-weight: 600;
+  color: var(--af-text-soft);
+}
+
+.af-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Modal */
+
+.af-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 40;
+}
+
+.af-modal-backdrop.is-open {
+  display: flex;
+}
+
+.af-modal {
+  background: #ffffff;
+  border-radius: var(--af-radius-lg);
+  box-shadow: var(--af-shadow-soft);
+  padding: 1rem 1.25rem 0.9rem;
+  max-width: 720px;
+  width: 100%;
+}
+
+.af-modal__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.af-modal__title {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.af-modal__close {
+  border: none;
+  background: transparent;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.af-modal__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.af-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+/* Grillas internas */
+
+.af-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.af-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+/* POS */
+
+.af-pos-layout {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 1rem;
+}
+
+.af-pos-products {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.af-pos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.5rem;
+}
+
+.af-pos-card {
+  border-radius: var(--af-radius-md);
+  border: 1px solid var(--af-border-soft);
+  padding: 0.5rem;
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  cursor: pointer;
+  background: #ffffff;
+}
+
+.af-pos-card:hover {
+  border-color: var(--af-primary);
+}
+
+.af-pos-total {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
